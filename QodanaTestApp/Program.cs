@@ -8,7 +8,7 @@ internal class Program
 
     private static void Main(string[] args)
     {
-        // 1. Ongebruikte variabele
+        // 1. Ongebruikte variabele ssssssss
         var unusedVariable = 42;
 
         // 2. Mogelijke NullReferenceException (geeft wel een warning, geen compile-fout)
